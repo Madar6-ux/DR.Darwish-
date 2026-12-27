@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عيادة د. درويش أحمد</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0e8f9a">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f5f7fa;--card:#fff;--tx:#1b2430;--mu:#6b7686;--bd:#dfe4ea;--pr:#0e7c86;--prt:#fff;--dn:#c0392b;--ok:#1e8e4e;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12171d;--card:#1b222b;--tx:#e8edf2;--mu:#98a3b3;--bd:#2b3441;--pr:#2bb3bf;--prt:#06222a;--dn:#ef6a5b;--ok:#4cc27f;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;font-size:15px}
+header{background:var(--pr);color:var(--prt);padding:12px 16px;font-weight:700;font-size:17px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:var(--card);border-bottom:1px solid var(--bd)}
+nav button{flex:none;border:1px solid var(--bd);background:var(--bg);color:var(--tx);padding:8px 14px;border-radius:20px;cursor:pointer;font:inherit}
+nav button.on{background:var(--pr);color:var(--prt);border-color:var(--pr)}
+main{padding:14px;max-width:980px;margin:auto}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:14px}
+h3{margin:0 0 10px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px}
+.stat b{display:block;font-size:22px;color:var(--pr)}.stat span{color:var(--mu);font-size:13px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+input,select,textarea{font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px;flex:1;min-width:120px}
+button.b{background:var(--pr);color:var(--prt);border:0;border-radius:8px;padding:8px 16px;cursor:pointer;font:inherit}
+button.x{background:none;border:0;color:var(--dn);cursor:pointer;font:inherit}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse}
+th,td{text-align:right;padding:8px;border-bottom:1px solid var(--bd);white-space:nowrap}th{color:var(--mu);font-weight:600;font-size:13px}
+.tag{padding:2px 8px;border-radius:10px;font-size:12px;background:var(--bg);border:1px solid var(--bd)}
+.arch{display:grid;grid-template-columns:repeat(16,1fr);gap:3px;direction:ltr;margin-bottom:6px}
+.tooth{aspect-ratio:1/1.2;border:1px solid var(--bd);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:11px;cursor:pointer;color:#fff;background:#8aa;min-width:0}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mu);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;margin-left:4px}
+.warn{color:var(--dn)}.ok{color:var(--ok)}.mu{color:var(--mu)}
+.ba{position:relative;direction:ltr;overflow:hidden;border-radius:14px;max-width:560px;margin:auto;user-select:none;background:#000;line-height:0}
+.ba img{width:100%;display:block;max-height:420px;object-fit:cover}
+.ba .top{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
+.ba .top img{height:100%}
+.ba .ln{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.6)}
+.ba .lb{position:absolute;top:10px;background:rgba(0,0,0,.55);color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;line-height:1.4}
+.l1{left:10px}.l2{right:10px}
+label.b{display:inline-block}
+.br{display:flex;align-items:center;gap:8px;margin:7px 0;font-size:13px}.br span{width:90px;flex:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trk{flex:1;height:14px;background:var(--bg);border-radius:7px;overflow:hidden;border:1px solid var(--bd)}.trk i{display:block;height:100%;background:linear-gradient(90deg,var(--pr),#6fd3da);border-radius:7px}
+.br b{width:60px;text-align:left;flex:none}
+header{background:linear-gradient(135deg,var(--pr),#1a5f8a)}
+.card,.stat{box-shadow:0 2px 10px rgba(0,0,0,.06)}
+:root{--bg:#eef3f8;--card:rgba(255,255,255,.86);--bd:#e1e9f1;--pr:#0e8f9a;--pr2:#1a5f8a;--sh:0 8px 28px rgba(20,60,90,.08)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1218;--card:rgba(27,34,43,.82);--bd:#263140;--pr:#2bb3bf;--pr2:#2a7fb8;--sh:0 8px 28px rgba(0,0,0,.35)}}
+body{font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background-color:var(--bg);background-image:radial-gradient(circle at 92% -8%,rgba(14,143,154,.22),transparent 45%),radial-gradient(circle at 0 100%,rgba(26,95,138,.18),transparent 42%);background-attachment:fixed;min-height:100vh}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:linear-gradient(135deg,var(--pr),var(--pr2));color:#fff;padding:16px 20px;font-size:19px;font-weight:800;border-radius:0 0 24px 24px;box-shadow:0 8px 24px rgba(14,143,154,.3)}
+nav{background:transparent;border:0;padding:16px 14px 4px;max-width:980px;margin:auto}
+nav button{background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:9px 18px;font-weight:600;box-shadow:var(--sh);transition:.2s}
+nav button:hover{transform:translateY(-2px)}
+nav button.on{background:linear-gradient(135deg,var(--pr),var(--pr2));color:#fff;border-color:transparent}
+.card,.stat{border:1px solid var(--bd);border-radius:20px;box-shadow:var(--sh);backdrop-filter:blur(10px)}
+.card{padding:18px}
+.stat{border-top:3px solid var(--pr);padding:16px;transition:.2s}.stat:hover{transform:translateY(-3px)}
+.stat b{font-size:30px;font-weight:800}
+h3{font-weight:800;font-size:17px}
+input,select,textarea{border-radius:12px;padding:11px 13px;transition:.2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--pr);box-shadow:0 0 0 3px rgba(14,143,154,.22)}
+.b{background:linear-gradient(135deg,var(--pr),var(--pr2))!important;color:#fff!important;border-radius:12px!important;padding:10px 22px!important;font-weight:600;box-shadow:0 6px 16px rgba(14,143,154,.32);transition:.2s}
+.b:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(14,143,154,.4)}
+th{font-weight:600;letter-spacing:.2px}td,th{padding:12px 10px}
+tr:hover td{background:rgba(14,143,154,.07)}
+.tooth{border-radius:9px;transition:.15s;box-shadow:inset 0 -3px 0 rgba(0,0,0,.2)}.tooth:hover{transform:scale(1.14);z-index:2}
+#app>*{animation:fi .35s ease both}
+@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.lg{padding:34px 26px!important;margin-top:9vh!important}
+.logo{width:76px;height:76px;margin:0 auto 14px;border-radius:24px;background:linear-gradient(135deg,var(--pr),var(--pr2));display:flex;align-items:center;justify-content:center;font-size:38px;box-shadow:0 12px 28px rgba(14,143,154,.4)}
+.sig{display:flex;align-items:center;justify-content:center;gap:8px;direction:ltr;width:max-content;max-width:100%;margin:20px auto 6px;padding:7px 18px;border-radius:999px;border:1px solid var(--bd);background:var(--card);box-shadow:var(--sh);font-size:13px;letter-spacing:.6px;backdrop-filter:blur(10px)}
+.sig::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pr);box-shadow:0 0 0 3px rgba(14,143,154,.2),0 0 10px var(--pr)}
+.sig span{font-family:ui-monospace,Consolas,monospace;color:var(--pr);font-weight:700}
+.sig b{background:linear-gradient(90deg,var(--pr),var(--pr2));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.hero{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:24px;border-radius:26px;margin-bottom:14px;color:#fff;background:linear-gradient(135deg,var(--pr),var(--pr2));box-shadow:0 14px 34px rgba(14,143,154,.35);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:rgba(255,255,255,.1);left:-70px;top:-90px}
+.hs1{font-size:23px;font-weight:800}.hs2{opacity:.85;font-size:13px;margin-top:4px}
+.ring{width:88px;height:88px;border-radius:50%;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(closest-side,var(--pr2) 76%,transparent 78%),conic-gradient(#fff calc(var(--p)*1%),rgba(255,255,255,.25) 0);position:relative;z-index:1}
+.ring b{font-size:19px;line-height:1}.ring small{font-size:10px;opacity:.85}
+.ic{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:21px;margin-bottom:10px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+.qa{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.qa .b{flex:1;min-width:120px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.ap{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--bd)}.ap:last-child{border:0}
+.tm{background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:6px 10px;font-weight:800;min-width:56px;text-align:center;direction:ltr}
+</style>
+</head>
+<body>
+<header style="display:flex;justify-content:space-between;align-items:center"><span id="hn">🦷 عيادة د. درويش أحمد</span><button id="lo" onclick="logout()" style="display:none;background:rgba(255,255,255,.2);color:inherit;border:0;border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit;font-weight:400;font-size:13px">خروج</button></header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<script>
+var ST={"سليمة":"#4a9d7a","تسوس":"#d9822b","حشو":"#3b7dd8","عصب":"#8e44ad","تاج":"#c9a227","خلع":"#7f8c8d"};
+var TABS=[["home","الرئيسية"],["pat","المرضى"],["app","المواعيد"],["chart","خريطة الأسنان"],["ba","قبل / بعد"],["bill","الفواتير"],["an","التحليلات"],["inv","المخزون"],["set","الإعدادات"]];
+var db={pat:[],app:[],bill:[],inv:[]},tab="home",sel=null;
+try{var s=localStorage.getItem("dc1");if(s)db=JSON.parse(s)}catch(e){}
+if(!db.pat.length&&!db.inv.length){db.inv=[{n:"مخدر موضعي",q:20,m:10},{n:"قفازات (علبة)",q:3,m:5}]}
+function save(){try{localStorage.setItem("dc1",JSON.stringify(db))}catch(e){}}
+function $(i){return document.getElementById(i)}
+function v(i){return $(i).value.trim()}
+var USERS=[{u:"darwish",p:"1234",n:"د. درويش أحمد",r:"مدير"},{u:"reception",p:"1234",n:"الاستقبال",r:"ريسبشن"}];
+var user=null;try{user=JSON.parse(sessionStorage.getItem("dcu"))}catch(e){}
+function loginView(){$("nav").innerHTML="";$("lo").style.display="none";$("app").innerHTML='<div class="card lg" style="max-width:380px;margin:40px auto;text-align:center"><div class="logo">🦷</div><h3 style="font-size:19px">'+esc(cn())+'</h3><div class="mu" style="margin-bottom:14px">تسجيل الدخول</div><div class="row"><input id="lu" placeholder="اسم المستخدم" autocapitalize="off"></div><div class="row"><input id="lp" type="password" placeholder="كلمة المرور" onkeydown="if(event.keyCode==13)doLogin()"></div><div id="le" class="warn" style="min-height:20px"></div><button class="b" style="width:100%" onclick="doLogin()">دخول</button><div class="sig"><span>eng.</span><b>Ahmed kabou</b></div></div>'}
+function doLogin(){var u=USERS.find(function(x){return x.u==v("lu").toLowerCase()&&curPw(x)==$("lp").value});if(!u){$("le").textContent="بيانات الدخول غير صحيحة";return}user=u;try{sessionStorage.setItem("dcu",JSON.stringify(u))}catch(e){}tab="home";render()}
+function logout(){user=null;try{sessionStorage.removeItem("dcu")}catch(e){}render()}
+function uid(){return Date.now()+Math.floor(Math.random()*999)}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function pn(id){var p=db.pat.find(function(x){return x.id==id});return p?esc(p.name):"—"}
+function popt(){return db.pat.map(function(p){return'<option value="'+p.id+'">'+esc(p.name)+"</option>"}).join("")}
+function go(t){tab=t;render()}
+function render(){
+ try{$("hn").textContent="🦷 "+cn();document.title=cn()}catch(e){}
+ if(!user){loginView();return}
+ $("lo").style.display="";
+ $("nav").innerHTML=TABS.filter(function(t){return!(user.r=="ريسبشن"&&t[0]=="an")}).map(function(t){return'<button class="'+(t[0]==tab?"on":"")+'" onclick="go(\''+t[0]+'\')">'+t[1]+"</button>"}).join("");
+ $("app").innerHTML=V[tab]();
+}
+function today(){return new Date().toISOString().slice(0,10)}
+var V={
+set:function(){
+ var ad=user.r=="مدير",lb=db.cfg&&db.cfg.lb,dd=lb?Math.floor((new Date(today())-new Date(lb))/864e5):null;
+ var h='<div class="card"><h3>تغيير كلمة المرور</h3><div class="row"><input id="o" type="password" placeholder="كلمة المرور الحالية"></div><div class="row"><input id="n1" type="password" placeholder="الجديدة (4 حروف على الأقل)"><input id="n2" type="password" placeholder="تأكيد كلمة المرور"></div><div class="row"><button class="b" onclick="chPw()">حفظ</button><span id="pm" class="mu"></span></div></div>';
+ if(ad){
+  h+='<div class="card"><h3>اسم العيادة</h3><div class="row"><input id="cnm" value="'+esc(cn())+'"><button class="b" onclick="svName()">حفظ</button></div></div>';
+  h+='<div class="card"><h3>كلمة مرور الاستقبال</h3><div class="row"><input id="rp" type="password" placeholder="كلمة مرور جديدة للاستقبال"><button class="b" onclick="rpw()">تغيير</button></div><span id="rm" class="mu"></span></div>';
+  h+='<div class="card"><h3>النسخ الاحتياطي</h3><div class="'+(lb&&dd<=7?"ok":"warn")+'" style="margin-bottom:10px">'+(lb?"آخر نسخة: "+lb+(dd>7?" (مر أكثر من أسبوع)":""):"لم تُنزَّل نسخة احتياطية بعد")+'</div><div class="row"><button class="b" onclick="bk()">⬇ تنزيل نسخة احتياطية</button><label class="b" style="cursor:pointer">⬆ استرجاع نسخة<input type="file" accept=".json,application/json" hidden onchange="rs(this)"></label></div><span class="mu">النسخة ملف يحتوي كل المرضى والمواعيد والفواتير والمخزون والصور. احفظه على فلاشة أو جوجل درايف، ويفضّل أسبوعياً.</span></div>';
+ }
+ return h+'<div class="card"><h3>تثبيت كتطبيق</h3><span class="mu">في Edge: النقط الثلاثة ⋯ ثم Apps ثم Install this site as an app. على الموبايل: Add to Home Screen. يعمل التثبيت لما يُفتح النظام من رابط الموقع.</span></div>'},
+home:function(){return homeNew()},home0:function(){
+ var td=db.app.filter(function(a){return a.d==today()}).length;
+ var tot=db.bill.reduce(function(s,b){return s+b.a},0),pd=db.bill.reduce(function(s,b){return s+b.p},0);
+ var low=db.inv.filter(function(i){return i.q<=i.m});
+ return'<h3>'+esc(user.n)+'</h3><div class="grid"><div class="stat"><b>'+db.pat.length+'</b><span>مريض</span></div><div class="stat"><b>'+td+'</b><span>مواعيد اليوم</span></div><div class="stat"><b>'+pd+'</b><span>المحصّل (ج.م)</span></div><div class="stat"><b class="warn">'+(tot-pd)+'</b><span>مستحقات متبقية</span></div></div><div class="card" style="margin-top:14px"><h3>تنبيهات المخزون</h3>'+(low.length?low.map(function(i){return'<div class="warn">'+esc(i.n)+" — المتبقي "+i.q+"</div>"}).join(""):'<span class="ok">لا يوجد نقص</span>')+'</div><div class="sig"><span>eng.</span><b>Ahmed kabou</b></div>'},
+pat:function(){
+ return'<div class="card"><h3>مريض جديد</h3><div class="row"><input id="pn" placeholder="الاسم"><input id="pp" placeholder="الهاتف" inputmode="tel"></div><div class="row"><input id="pm" placeholder="تاريخ مرضي / حساسية / أمراض مزمنة"><button class="b" onclick="addP()">إضافة</button></div></div><div class="card tw"><table><tr><th>الاسم</th><th>الهاتف</th><th>ملاحظات طبية</th><th></th></tr>'+db.pat.map(function(p){return"<tr><td>"+esc(p.name)+"</td><td>"+esc(p.ph)+"</td><td>"+esc(p.md)+'</td><td><button class="x" onclick="delP('+p.id+')">حذف</button></td></tr>'}).join("")+"</table></div>"},
+app:function(){
+ var l=db.app.slice().sort(function(a,b){return(a.d+a.t)<(b.d+b.t)?-1:1});
+ return'<div class="card"><h3>حجز موعد</h3><div class="row"><select id="ap">'+popt()+'</select><input id="ad" type="date" value="'+today()+'"><input id="at" type="time" value="10:00"></div><div class="row"><input id="adr" placeholder="الدكتور"><input id="ar" placeholder="السبب (كشف، حشو...)"><button class="b" onclick="addA()">حجز</button></div></div><div class="card tw"><table><tr><th>التاريخ</th><th>الوقت</th><th>المريض</th><th>الدكتور</th><th>السبب</th><th></th></tr>'+l.map(function(a){return"<tr><td>"+a.d+"</td><td>"+a.t+"</td><td>"+pn(a.p)+"</td><td>"+esc(a.dr)+"</td><td>"+esc(a.r)+'</td><td><button class="x" onclick="delA('+a.id+')">إلغاء</button></td></tr>'}).join("")+"</table></div>"},
+chart:function(){
+ if(!db.pat.length)return'<div class="card mu">أضف مريضاً أولاً.</div>';
+ if(!sel||!db.pat.some(function(p){return p.id==sel}))sel=db.pat[0].id;
+ var p=db.pat.find(function(x){return x.id==sel});p.t=p.t||{};
+ function arch(a){return'<div class="arch">'+a.map(function(n){var s=p.t[n]||"سليمة";return'<div class="tooth" style="background:'+ST[s]+'" title="'+s+'" onclick="cyc('+n+')">'+n+"</div>"}).join("")+"</div>"}
+ var up=[18,17,16,15,14,13,12,11,21,22,23,24,25,26,27,28],lo=[48,47,46,45,44,43,42,41,31,32,33,34,35,36,37,38];
+ return'<div class="card"><div class="row"><select id="cs" onchange="sel=this.value;render()">'+db.pat.map(function(x){return'<option value="'+x.id+'"'+(x.id==sel?" selected":"")+">"+esc(x.name)+"</option>"}).join("")+"</select></div><h3>اضغط على السنة لتغيير حالتها</h3>"+arch(up)+arch(lo)+'<div class="legend">'+Object.keys(ST).map(function(k){return'<span><i style="background:'+ST[k]+'"></i>'+k+"</span>"}).join("")+"</div></div>"},
+ba:function(){
+ if(!db.pat.length)return'<div class="card mu">أضف مريضاً أولاً.</div>';
+ if(!sel||!db.pat.some(function(p){return p.id==sel}))sel=db.pat[0].id;
+ var p=db.pat.find(function(x){return x.id==sel}),i=p.ba||{};
+ var h='<div class="card"><div class="row"><select onchange="sel=this.value;render()">'+db.pat.map(function(x){return'<option value="'+x.id+'"'+(x.id==sel?" selected":"")+">"+esc(x.name)+"</option>"}).join("")+'</select></div><div class="row"><label class="b" style="cursor:pointer">📷 صورة قبل<input type="file" accept="image/*" hidden onchange="up(this,\'b\')"></label><label class="b" style="cursor:pointer">📷 صورة بعد<input type="file" accept="image/*" hidden onchange="up(this,\'a\')"></label></div>';
+ if(i.b&&i.a)h+='<div class="ba"><img src="'+i.a+'" alt=""><div class="top" id="bt"><img src="'+i.b+'" alt=""></div><div class="ln" id="bl"></div><span class="lb l1">قبل</span><span class="lb l2">بعد</span></div><input type="range" min="0" max="100" value="50" oninput="sl(this.value)" style="width:100%;margin-top:12px">';
+ else h+='<span class="mu">ارفع الصورتين (قبل وبعد) لعرض المقارنة بالسلايدر.</span>';
+ return h+'</div>'},
+an:function(){
+ var rev={},pr={},dr={},tot=0,pd=0;
+ db.bill.forEach(function(b){var m=(b.dt||today()).slice(0,7);rev[m]=(rev[m]||0)+b.p;var k=b.d||"أخرى";pr[k]=(pr[k]||0)+b.a;tot+=b.a;pd+=b.p});
+ db.app.forEach(function(a){var k=a.dr||"غير محدد";dr[k]=(dr[k]||0)+1});
+ function arr(o,n){return Object.keys(o).map(function(k){return[k,o[k]]}).sort(function(a,b){return b[1]-a[1]}).slice(0,n)}
+ var ms=Object.keys(rev).sort().slice(-6).map(function(k){return[k,rev[k]]});
+ return'<div class="grid"><div class="stat"><b>'+(tot?Math.round(pd/tot*100):0)+'%</b><span>نسبة التحصيل</span></div><div class="stat"><b>'+db.bill.length+'</b><span>عدد الفواتير</span></div><div class="stat"><b>'+(db.bill.length?Math.round(tot/db.bill.length):0)+'</b><span>متوسط الفاتورة</span></div></div><div class="card" style="margin-top:14px"><h3>الإيرادات الشهرية</h3>'+bars(ms)+'</div><div class="card"><h3>أكثر الإجراءات إيراداً</h3>'+bars(arr(pr,5))+'</div><div class="card"><h3>المواعيد لكل دكتور</h3>'+bars(arr(dr,5))+'</div>'},
+bill:function(){
+ return'<div class="card"><h3>فاتورة جديدة</h3><div class="row"><select id="bp">'+popt()+'</select><input id="bd" placeholder="الإجراء"></div><div class="row"><input id="ba" type="number" placeholder="المبلغ" inputmode="numeric"><input id="bpd" type="number" placeholder="المدفوع الآن" inputmode="numeric"><button class="b" onclick="addB()">حفظ</button></div></div><div class="card tw"><table><tr><th>المريض</th><th>الإجراء</th><th>المبلغ</th><th>المدفوع</th><th>المتبقي</th><th></th></tr>'+db.bill.map(function(b){var r=b.a-b.p;return"<tr><td>"+pn(b.pid)+"</td><td>"+esc(b.d)+"</td><td>"+b.a+"</td><td>"+b.p+'</td><td class="'+(r>0?"warn":"ok")+'">'+r+"</td><td>"+(r>0?'<button class="x" style="color:var(--pr)" onclick="pay('+b.id+')">تسديد</button>':"")+"</td></tr>"}).join("")+"</table></div>"},
+inv:function(){
+ return'<div class="card"><h3>صنف جديد</h3><div class="row"><input id="in" placeholder="الصنف"><input id="iq" type="number" placeholder="الكمية" inputmode="numeric"><input id="im" type="number" placeholder="حد التنبيه" inputmode="numeric"><button class="b" onclick="addI()">إضافة</button></div></div><div class="card tw"><table><tr><th>الصنف</th><th>الكمية</th><th>الحد</th><th></th></tr>'+db.inv.map(function(i,k){return"<tr><td>"+esc(i.n)+'</td><td class="'+(i.q<=i.m?"warn":"")+'">'+i.q+"</td><td>"+i.m+'</td><td><button class="x" style="color:var(--pr)" onclick="stk('+k+',-1)">−</button> <button class="x" style="color:var(--pr)" onclick="stk('+k+',1)">+</button> <button class="x" onclick="delI('+k+')">حذف</button></td></tr>'}).join("")+"</table></div>"}
+};
+function addP(){if(!v("pn"))return;db.pat.push({id:uid(),name:v("pn"),ph:v("pp"),md:v("pm"),c:today(),t:{}});save();render()}
+function delP(id){if(!confirm("حذف المريض؟"))return;db.pat=db.pat.filter(function(p){return p.id!=id});save();render()}
+function addA(){if(!v("ap"))return;db.app.push({id:uid(),p:v("ap"),d:v("ad"),t:v("at"),dr:v("adr"),r:v("ar")});save();render()}
+function delA(id){db.app=db.app.filter(function(a){return a.id!=id});save();render()}
+function cyc(n){var p=db.pat.find(function(x){return x.id==sel}),k=Object.keys(ST),c=p.t[n]||"سليمة";p.t[n]=k[(k.indexOf(c)+1)%k.length];save();render()}
+function addB(){var a=+v("ba");if(!v("bp")||!a)return;var x0=Math.min(+v("bpd")||0,a);db.bill.push({id:uid(),pid:v("bp"),d:v("bd"),dt:today(),a:a,p:x0,pays:x0>0?[{dt:today(),x:x0}]:[]});save();render()}
+function pay(id){var b=db.bill.find(function(x){return x.id==id}),x=+prompt("المبلغ المدفوع؟ (المتبقي "+(b.a-b.p)+")");if(x>0){var y=Math.min(b.a-b.p,x);b.p+=y;(b.pays=b.pays||[]).push({dt:today(),x:y});save();render()}}
+function addI(){if(!v("in"))return;db.inv.push({n:v("in"),q:+v("iq")||0,m:+v("im")||0});save();render()}
+function stk(k,d){db.inv[k].q=Math.max(0,db.inv[k].q+d);save();render()}
+function delI(k){db.inv.splice(k,1);save();render()}
+var hday=null;
+function setDay(x){hday=x||null;render()}
+function dayInc(d){var s=0;db.bill.forEach(function(b){var ps=b.pays||(b.p?[{dt:b.dt||today(),x:b.p}]:[]);ps.forEach(function(p){if(p.dt==d)s+=p.x})});return s}
+function homeNew(){
+ var t=hday||today(),isT=t==today(),w=isT?"اليوم":"اليوم المحدد",tot=0,pd=0;
+ db.bill.forEach(function(b){tot+=b.a;pd+=b.p});
+ var rate=tot?Math.round(pd/tot*100):0;
+ var tl=db.app.filter(function(a){return a.d==t}).sort(function(a,b){return a.t<b.t?-1:1});
+ var inc=dayInc(t),np=db.pat.filter(function(p){return p.c==t}).length,iv=db.bill.filter(function(b){return(b.dt||today())==t}).length;
+ var low=db.inv.filter(function(i){return i.q<=i.m});
+ var dt=new Date(t+"T00:00:00").toLocaleDateString("ar-EG",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+ function st(ic,n,l,c){return'<div class="stat"><div class="ic" style="background:'+c+'">'+ic+'</div><b>'+n+'</b><span>'+l+'</span></div>'}
+ return'<div class="hero"><div><div class="hs1">'+esc(user.n)+'</div><div class="hs2">'+dt+'</div></div><div class="ring" style="--p:'+rate+'"><b>'+rate+'%</b><small>التحصيل العام</small></div></div>'
+ +'<div class="row"><input type="date" value="'+t+'" onchange="setDay(this.value)"><button class="b" onclick="setDay()">'+(isT?"اليوم":"رجوع لليوم")+'</button></div>'
+ +'<div class="grid">'+st("💰",inc,"إيراد "+w+" (ج.م)","linear-gradient(135deg,#1e8e4e,#4cc27f)")+st("📅",tl.length,"مواعيد "+w,"linear-gradient(135deg,#3b7dd8,#6aa5ee)")+st("👥",np,"مرضى جدد "+w,"linear-gradient(135deg,#0e8f9a,#2bb3bf)")+st("🧾",iv,"فواتير "+w,"linear-gradient(135deg,#d9822b,#f0a85a)")+'</div>'
+ +'<div class="qa"><button class="b" onclick="go(&quot;pat&quot;)">＋ مريض جديد</button><button class="b" onclick="go(&quot;app&quot;)">＋ حجز موعد</button><button class="b" onclick="go(&quot;bill&quot;)">＋ فاتورة</button></div>'
+ +'<div class="two"><div class="card"><h3>مواعيد '+w+'</h3>'+(tl.length?tl.map(function(a){return'<div class="ap"><span class="tm">'+a.t+'</span><div><b>'+pn(a.p)+'</b><div class="mu">'+esc(a.dr)+(a.r?" · "+esc(a.r):"")+'</div></div></div>'}).join(""):'<span class="mu">لا توجد مواعيد</span>')+'</div>'
+ +'<div class="card"><h3>تنبيهات المخزون</h3>'+(low.length?low.map(function(i){return'<div class="ap"><span class="tm" style="color:var(--dn)">'+i.q+'</span><div><b>'+esc(i.n)+'</b><div class="mu">الحد الأدنى '+i.m+'</div></div></div>'}).join(""):'<span class="ok">✓ لا يوجد نقص</span>')+'</div></div>'
+ +'<div class="card"><h3>الإجمالي العام</h3><div class="mu">'+db.pat.length+' مريض · المحصّل '+pd+' ج.م · المستحقات المتبقية '+(tot-pd)+' ج.م</div></div>'
+ +'<div class="sig"><span>eng.</span><b>Ahmed kabou</b></div>'}
+function cn(){return(db.cfg&&db.cfg.name)||"عيادة د. درويش أحمد"}
+function curPw(u){return(db.cfg&&db.cfg.pw&&db.cfg.pw[u.u])||u.p}
+function setPw(k,p){db.cfg=db.cfg||{};db.cfg.pw=db.cfg.pw||{};db.cfg.pw[k]=p;save()}
+function chPw(){var u=USERS.find(function(x){return x.u==user.u}),m=$("pm"),a=$("n1").value;if($("o").value!=curPw(u)){m.textContent="كلمة المرور الحالية غير صحيحة";return}if(a.length<4){m.textContent="كلمة المرور قصيرة";return}if(a!=$("n2").value){m.textContent="التأكيد غير مطابق";return}setPw(u.u,a);m.textContent="✓ تم الحفظ"}
+function rpw(){var a=$("rp").value;if(a.length<4){$("rm").textContent="كلمة المرور قصيرة";return}setPw("reception",a);$("rp").value="";$("rm").textContent="✓ تم تغيير كلمة مرور الاستقبال"}
+function svName(){var n=v("cnm");if(!n)return;db.cfg=db.cfg||{};db.cfg.name=n;save();render()}
+function bk(){var b=new Blob([JSON.stringify(db)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="clinic-backup-"+today()+".json";document.body.appendChild(a);a.click();a.remove();db.cfg=db.cfg||{};db.cfg.lb=today();save();render()}
+function rs(inp){var f=inp.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var o=JSON.parse(r.result);if(!o.pat||!o.app||!o.bill||!o.inv)throw 0;if(!confirm("سيتم استبدال كل البيانات الحالية بالنسخة المحددة. متأكد؟"))return;db=o;save();alert("تم الاسترجاع");render()}catch(e){alert("الملف غير صالح")}};r.readAsText(f)}
+function bars(a){var m=Math.max.apply(null,a.map(function(x){return x[1]}).concat([1]));return a.map(function(x){return'<div class="br"><span>'+esc(x[0])+'</span><div class="trk"><i style="width:'+(x[1]/m*100)+'%"></i></div><b>'+x[1]+'</b></div>'}).join("")||'<span class="mu">لا توجد بيانات بعد</span>'}
+function sl(x){$("bt").style.clipPath="inset(0 "+(100-x)+"% 0 0)";$("bl").style.left=x+"%"}
+function up(inp,k){var f=inp.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var s=Math.min(1,700/im.width),c=document.createElement("canvas");c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);var p=db.pat.find(function(x){return x.id==sel});p.ba=p.ba||{};p.ba[k]=c.toDataURL("image/jpeg",0.7);save();render()};im.src=r.result};r.readAsDataURL(f)}
+render();
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+</script>
+</body>
+</html>
